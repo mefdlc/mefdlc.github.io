@@ -3,66 +3,57 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10121b">
-  <meta name="description" content="Разработка сайтов, Telegram-ботов и автоматизация задач.">
-  <title>CodeDock — веб-разработка</title>
+  <meta name="theme-color" content="#0a0a0b">
+  <meta name="description" content="Mefdlc — клиент для Minecraft. Возможности и информация о доступе.">
+  <title>Mefdlc — клиент для Minecraft</title>
   <link rel="stylesheet" href="style.css">
   <script src="config.js" defer></script>
   <script src="script.js" defer></script>
 </head>
 <body>
-  <header class="header wrap">
-    <a class="brand" href="#top"><span class="mark">/›</span> CodeDock<span class="dot">.</span></a>
-    <nav aria-label="Навигация"><a href="#services">Услуги</a><a href="#process">Как работаем</a></nav>
-    <a class="small-btn" href="#brief">Создать заявку <span>↗</span></a>
-  </header>
-  <main id="top">
-    <section class="hero wrap">
-      <div class="hero-copy">
-        <div class="eyebrow"><i></i> WEB DEVELOPMENT</div>
-        <h1>Код для ваших<br><em>идей.</em></h1>
-        <p>Сайты, Telegram-боты и автоматизация. Опишите задачу и подготовьте заявку за пару минут.</p>
-        <div class="actions"><a class="primary" href="#brief">Обсудить задачу <span>↗</span></a><a class="text-link" href="#services">Смотреть услуги ↓</a></div>
-      </div>
-      <div class="visual" aria-hidden="true">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="terminal">
-          <div class="terminal-bar"><span class="lights"><b></b><b></b><b></b></span><span>project.js</span><span>⌘</span></div>
-          <div class="code"><div><small>01</small><span class="purple">const</span> project = {</div>
-          <div><small>02</small>&nbsp; name: <span class="mint">"Your idea"</span>,</div>
-          <div><small>03</small>&nbsp; type: <span class="mint">"web"</span>,</div>
-          <div><small>04</small>&nbsp; status: <span class="mint">"ready"</span></div>
-          <div><small>05</small>};</div><div><small>06</small><span class="purple">build</span>(project); <strong>▍</strong></div></div>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <h1 id="hero-title">О нас</h1>
+        <p>Мы предоставляем вам лучший клиент для комфортной игры, который даст вам наилучшие впечатления от игры.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#access"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V6a5 5 0 0 1 10 0v2h3l1 13H3L4 8h3zm2 0h6V6a3 3 0 0 0-6 0v2z"/></svg>Купить</a>
+          <a class="button secondary" href="#features">Подробнее <span aria-hidden="true">➜</span></a>
         </div>
-        <div class="visual-tag"><i></i> Ready to build</div>
       </div>
     </section>
-    <section id="services" class="section wrap">
-      <div class="section-label">01 / УСЛУГИ</div><h2>Что можно создать</h2>
-      <div class="cards">
-        <article><div class="icon">⌘</div><h3>Веб-сайты</h3><p>Лендинги, каталоги и адаптивные интерфейсы для бизнеса.</p></article>
-        <article><div class="icon">✈</div><h3>Telegram-боты</h3><p>Боты для заявок, уведомлений и работы с клиентами.</p></article>
-        <article><div class="icon">⚙</div><h3>Автоматизация</h3><p>Скрипты и интеграции между сервисами и API.</p></article>
+    <section class="section" id="features">
+      <div class="container">
+        <p class="kicker">MEFDLC</p>
+        <h2>Наши преимущества</h2>
+        <p class="intro">Основные возможности клиента в одном месте.</p>
+        <div class="feature-grid">
+          <article><span class="feature-icon" aria-hidden="true">✦</span><h3>Внешний вид</h3><p>Настройте оформление интерфейса под свой вкус.</p></article>
+          <article><span class="feature-icon" aria-hidden="true">☷</span><h3>Настройки</h3><p>Подберите параметры клиента для своего игрового опыта.</p></article>
+          <article><span class="feature-icon" aria-hidden="true">⚡</span><h3>Производительность</h3><p>Параметры графики помогают адаптировать игру к компьютеру.</p></article>
+          <article><span class="feature-icon" aria-hidden="true">↻</span><h3>Обновления</h3><p>Информация об изменениях клиента доступна в разделе поддержки.</p></article>
+          <article><span class="feature-icon" aria-hidden="true">◈</span><h3>Поддержка</h3><p>Подготовьте запрос по установке или настройке клиента.</p></article>
+        </div>
       </div>
     </section>
-    <section id="process" class="section wrap">
-      <div class="section-label">02 / ПРОЦЕСС</div><h2>От идеи к результату</h2>
-      <div class="steps"><div><b>01</b><h3>Опишите задачу</h3><p>Укажите цель и нужные функции.</p></div><div><b>02</b><h3>Согласуйте детали</h3><p>Определите объём, сроки и стоимость.</p></div><div><b>03</b><h3>Проверьте результат</h3><p>Примите работу по согласованным критериям.</p></div></div>
-    </section>
-    <section id="brief" class="section wrap">
-      <div class="section-label">03 / ЗАЯВКА</div><h2>Расскажите об идее</h2>
-      <div class="form-panel">
-        <form id="brief-form">
-          <label>Тип задачи<select id="type" required><option value="">Выберите тип</option><option>Веб-сайт</option><option>Telegram-бот</option><option>Автоматизация</option><option>Другое</option></select></label>
-          <div class="row"><label>Бюджет<input id="budget" placeholder="Например, 15 000 ₽" maxlength="80"></label><label>Срок<input id="deadline" placeholder="Например, 2 недели" maxlength="80"></label></div>
-          <label>Описание<textarea id="details" required minlength="10" maxlength="5000" placeholder="Что нужно сделать и какие функции важны?"></textarea></label>
-          <button class="primary" type="submit">Подготовить заявку <span>↗</span></button>
+    <section class="section access" id="access">
+      <div class="container">
+        <p class="kicker">ДОСТУП</p>
+        <h2>Запросить доступ</h2>
+        <p class="intro">Подготовьте сообщение о покупке клиента.</p>
+        <form id="request-form">
+          <label for="message">Ваше сообщение</label>
+          <textarea id="message" required maxlength="1000">Здравствуйте! Хочу узнать о покупке клиента Mefdlc.</textarea>
+          <button class="button primary" type="submit">Подготовить сообщение</button>
         </form>
-        <div id="result" hidden><h3>Заявка готова</h3><textarea id="summary" readonly aria-label="Текст заявки"></textarea><div class="actions"><button id="copy" class="small-btn" type="button">Скопировать</button><a id="telegram" class="small-btn" hidden target="_blank" rel="noopener noreferrer">Открыть Telegram ↗</a></div></div>
-        <p id="notice" role="status" aria-live="polite"></p>
+        <div id="result" hidden>
+          <p id="notice" role="status" aria-live="polite"></p>
+          <textarea id="summary" readonly aria-label="Готовое сообщение"></textarea>
+          <div class="hero-actions"><button class="button secondary" id="copy" type="button">Скопировать</button><a class="button primary" id="telegram" hidden target="_blank" rel="noopener noreferrer">Открыть Telegram</a></div>
+        </div>
       </div>
     </section>
   </main>
-  <footer class="wrap footer"><a class="brand" href="#top"><span class="mark">/›</span> CodeDock<span class="dot">.</span></a><a href="#top">Наверх ↑</a></footer>
+  <footer><div class="container">© Mefdlc</div></footer>
 </body>
 </html>
